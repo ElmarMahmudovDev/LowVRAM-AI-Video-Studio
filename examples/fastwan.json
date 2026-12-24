@@ -1,0 +1,10 @@
+{
+  "model_type": "ti2v_2_2_fastwan",
+  "resolution": "704x1280",
+  "video_length": 121,
+  "num_inference_steps": 3,
+  "seed": 42,
+  "repeat_generation": 1,
+  "batch_size": 1,
+  "prompt": "A small lantern swings gently beneath a wooden roof at dusk. Locked camera."
+}

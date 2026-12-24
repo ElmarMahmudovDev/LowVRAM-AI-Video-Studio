@@ -1,0 +1,19 @@
+{
+  "model_type": "phantom_1.3B",
+  "prompt": "A lantern glowing under a wooden shelter at dusk. Rain drips from the roof, locked camera.",
+  "negative_prompt": "text, letters, watermark, logo, distorted, deformed, warped geometry, melting, morphing, flicker, extra limbs, cartoon, CGI, plastic, oversaturated, blurry, fast motion, shaky camera, cuts",
+  "resolution": "480x832",
+  "video_length": 81,
+  "seed": 42,
+  "num_inference_steps": 25,
+  "guidance_scale": 7.5,
+  "flow_shift": 5,
+  "sample_solver": "unipc",
+  "video_prompt_type": "I",
+  "remove_background_images_ref": 1,
+  "image_mode": 0,
+  "image_refs": [
+    "REPLACE_WITH_ABSOLUTE_IMAGE_PATH.png"
+  ],
+  "settings_version": 2.73
+}
